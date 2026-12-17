@@ -234,3 +234,5 @@ data/
 # Model weights
 *.pt
 *.pth
+# Generated model checkpoints
+outputs/checkpoints/
